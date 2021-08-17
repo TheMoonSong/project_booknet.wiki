@@ -1,1 +1,1 @@
-[API 문서 바로가기](ec2-54-180-94-35.ap-northeast-2.compute.amazonaws.com:8080/docs/index.html)
+- API 문서 바로가기 [링크](http://ec2-54-180-94-35.ap-northeast-2.compute.amazonaws.com:8080/docs/index.html)
